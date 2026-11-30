@@ -127,20 +127,10 @@ section.panel { background: #16382f; color: var(--cream); border-top: 0; }
 .panelists span { font-size: 15px; opacity: .88; }
 .panel + section { border-top: 0; }
 
-.frame { display: grid; grid-template-columns: 88px 1fr; gap: 6px 12px; margin: 0 0 22px; font-size: 15px; }
-.frame dt { font-weight: 700; }
-.frame dd { margin: 0; }
-.principles { list-style: none; counter-reset: p; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
-.principles li {
-  counter-increment: p;
-  display: grid; grid-template-columns: 34px 120px 1fr; gap: 4px 12px;
-  padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline;
-}
-.principles li::before {
-  content: counter(p); font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--gold);
-}
-.principles b { font-weight: 700; }
-.principles span { color: var(--ink-soft); font-size: 15px; }
+.words { list-style: none; margin: 0; padding: 6px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 0; }
+.words li { position: relative; border-top: 1px solid var(--gold); padding: 16px 8px 0 0; font-weight: 700; font-size: 17px; line-height: 1.4; }
+.words li::before { content: ""; position: absolute; top: -5px; left: 2px; width: 9px; height: 9px; background: var(--gold); transform: rotate(45deg); }
+@media (min-width: 700px) { .words { grid-template-columns: repeat(7, 1fr); } }
 
 /* 신청서 */
 .apply { padding-bottom: 56px; }
@@ -203,8 +193,6 @@ footer b { color: var(--ink); }
   .head { padding: 40px 0 36px; }
   .talks li { grid-template-columns: 1fr; }
   .talks .no { justify-self: start; }
-  .principles li { grid-template-columns: 28px 1fr; }
-  .principles span { grid-column: 2; }
   .card { padding: 22px 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -292,21 +280,16 @@ footer b { color: var(--ink); }
 
   <section aria-labelledby="t-guide">
     <div class="wrap">
-      <h2 class="sec-title" id="t-guide">가이드라인 미리 보기</h2>
-      <p class="sec-note">두 가지 가치 위에 일곱 가지 실천 원칙을 세우고, 사회복지사·이용자·동료·기관·사회 다섯 주체별 기준과 사례를 담았습니다.</p>
-      <dl class="frame">
-        <dt>목표</dt><dd>AI를 통한 사회복지실천 혁신 및 이용자 삶의 질 향상</dd>
-        <dt>가치</dt><dd>인간 존엄성, 사회정의</dd>
-      </dl>
-      <ol class="principles">
-        <li><b>인간중심성</b><span>AI는 사람의 판단을 돕는 도구로 쓰고, 사람이 개입할 수 있게 하며, 지나치게 의존하지 않는다.</span></li>
-        <li><b>공공성</b><span>인간 존엄성, 사회정의, 이용자 삶의 질을 높이고 이용자와의 신뢰를 쌓는 데 AI를 활용한다.</span></li>
-        <li><b>형평성</b><span>편향과 차별을 막고, 사회적 약자를 포함한 모든 사람이 AI 혜택과 논의 참여 기회를 공평하게 누리도록 한다.</span></li>
-        <li><b>투명성</b><span>AI를 썼다는 사실, 활용 수준, 한계, 판단 기준, 위험을 이해관계자가 알기 쉽게 공유한다.</span></li>
-        <li><b>책임성</b><span>각자의 역할과 책임을 다하고, 문제가 생기면 책임 소재를 밝혀 피해를 실질적으로 구제한다.</span></li>
-        <li><b>안전성</b><span>생명·신체·정신건강·재산에 피해가 없도록 위험 수준에 맞는 안전조치를 마련한다.</span></li>
-        <li><b>프라이버시 보호</b><span>부당한 감시를 막고, 개인정보는 정해진 목적의 필요한 범위에서만 처리한다.</span></li>
-      </ol>
+      <h2 class="sec-title" id="t-guide" style="margin-bottom:18px">가이드라인 주요 키워드</h2>
+      <ul class="words">
+        <li>인간중심성</li>
+        <li>공공성</li>
+        <li>형평성</li>
+        <li>투명성</li>
+        <li>책임성</li>
+        <li>안전성</li>
+        <li>프라이버시 보호</li>
+      </ul>
     </div>
   </section>
 
