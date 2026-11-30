@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 실천윤리 가이드라인 참가 신청</title>
-<meta name="description" content="사회복지사 인공지능(AI) 실천윤리 가이드라인 발제·토론. 2026. 12. 16.(수) 15:00~17:00, 서울특별시사회복지사협회 교육장 및 서울사회복지사 유튜브.">
-<meta property="og:title" content="사회복지사 인공지능(AI) 실천윤리 가이드라인 참가 신청">
+<title>AI 실천윤리 가이드라인(안) 토론회 참가 신청</title>
+<meta name="description" content="사회복지사 인공지능 실천윤리 가이드라인(안) 토론회. 2026. 12. 16.(수) 오후 3시~5시, 서울시사회복지사협회 교육장 및 서울사회복지사 유튜브.">
+<meta property="og:title" content="사회복지사 인공지능 실천윤리 가이드라인(안) 토론회 참가 신청">
 <meta property="og:description" content="2026. 12. 16.(수) 15:00~17:00 · 현장 참석 또는 유튜브 실시간 시청 · 신청 11. 30.(월)~12. 14.(월)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,16 +14,20 @@
 /* 배치: 좁은 단일 문서 열. 행사 개요는 공문식 항목 표, 순서는 2열, 신청서는 맨 아래 한 장. */
 :root {
   color-scheme: light;
-  --paper: #f3f6f5;
-  --sheet: #ffffff;
-  --ink: #14232b;
-  --ink-soft: #55666c;
-  --line: #d3dcda;
-  --accent: #0f6b5c;
-  --accent-deep: #0a4f44;
-  --accent-wash: #e3f0ed;
+  --paper: #f4eee0;
+  --sheet: #fffdf8;
+  --band: #e9dfc6;
+  --ink: #16332b;
+  --ink-soft: #5d6a61;
+  --line: #d8ccb1;
+  --accent: #1a4a3d;
+  --accent-deep: #123229;
+  --accent-wash: #e9dfc6;
+  --gold: #8f6b2c;
+  --gold-light: #e6cb8d;
+  --cream: #f7efdc;
   --warn: #a8480f;
-  --warn-wash: #fbeee4;
+  --warn-wash: #fbe9dc;
   --font-display: "Noto Serif KR", "Nanum Myeongjo", "Batang", serif;
   --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
@@ -51,26 +55,34 @@ a { color: var(--accent-deep); }
 .demo[hidden] { display: none; }
 
 /* 머리 */
-.head { padding: 48px 0 36px; }
-.host { font-size: 14px; font-weight: 700; color: var(--accent); letter-spacing: 0.02em; margin: 0 0 14px; }
-.head h1 {
-  font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(28px, 6.4vw, 44px); line-height: 1.3; letter-spacing: -0.01em;
+.head {
+  padding: 52px 0 44px; color: var(--cream);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(230,203,141,.20), transparent 46%),
+    radial-gradient(circle at 12% 110%, rgba(230,203,141,.10), transparent 50%),
+    #12362d;
 }
+.host { font-size: 14px; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin: 0 0 18px; }
+.head h1 { font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
 .head h1 span { display: block; }
-.lede { margin: 18px 0 0; color: var(--ink-soft); max-width: 34em; }
+.h-sm { font-family: var(--font-body); font-size: clamp(22px, 5.4vw, 34px); }
+.h-lg { font-family: var(--font-display); font-size: clamp(52px, 14vw, 92px); line-height: 1.15; }
+.h-gold { font-family: var(--font-display); font-size: clamp(34px, 9.4vw, 62px); color: var(--gold-light); }
+.kind { display: flex; align-items: center; gap: 16px; margin: 14px 0 0; font-family: var(--font-display); font-size: clamp(20px, 4.6vw, 26px); font-weight: 600; }
+.kind::after { content: ""; flex: 0 1 220px; height: 1px; background: var(--gold-light); opacity: .7; }
+.head .btn { background: var(--gold-light); color: #12362d; }
+.head .btn:hover { background: #f1dcab; }
 
-.facts {
-  margin: 30px 0 0; padding: 0;
-  border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line);
-}
-.facts div { display: grid; grid-template-columns: 88px 1fr; gap: 12px; padding: 13px 0; }
+.band { background: var(--band); padding: 6px 0; }
+.facts { margin: 0; padding: 0; }
+.facts div { display: grid; grid-template-columns: 88px 1fr; gap: 12px; padding: 12px 0; align-items: baseline; }
 .facts div + div { border-top: 1px solid var(--line); }
-.facts dt { font-weight: 700; font-size: 15px; }
-.facts dd { margin: 0; font-variant-numeric: tabular-nums; }
-.facts small { display: block; color: var(--ink-soft); font-size: 14px; }
+.facts dt { font-weight: 700; font-size: 14px; color: var(--gold); }
+.facts dd { margin: 0; font-weight: 500; font-variant-numeric: tabular-nums; }
+.facts .when { font-family: var(--font-display); font-weight: 700; font-size: 24px; line-height: 1.35; }
+.facts .when small { display: block; font-family: var(--font-body); font-size: 16px; }
 
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-top: 26px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-top: 30px; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 52px; padding: 0 28px;
@@ -79,12 +91,12 @@ a { color: var(--accent-deep); }
   transition: background .15s;
 }
 .btn:hover { background: var(--accent-deep); }
-.btn[disabled] { background: #9fb1ad; cursor: not-allowed; }
+.btn[disabled] { background: #a9b3a6; cursor: not-allowed; }
 .pill {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 6px 12px; border-radius: 999px;
   font-size: 14px; font-weight: 700;
-  background: var(--accent-wash); color: var(--accent-deep);
+  background: var(--cream); color: var(--accent-deep);
 }
 .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
 .pill.is-wait, .pill.is-closed { background: var(--warn-wash); color: var(--warn); }
@@ -94,16 +106,26 @@ section { padding: 40px 0; border-top: 1px solid var(--line); }
 .sec-title { font-family: var(--font-display); font-size: 24px; font-weight: 700; margin-bottom: 6px; }
 .sec-note { margin: 0 0 22px; color: var(--ink-soft); font-size: 15px; }
 
-.program { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px 36px; }
-.program h3 {
-  font-size: 14px; font-weight: 700; color: var(--accent);
-  padding-bottom: 8px; border-bottom: 2px solid var(--ink);
-}
-.people { list-style: none; margin: 0; padding: 0; }
-.people li { padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
-.people b { font-weight: 700; font-size: 17px; }
-.people span { color: var(--ink-soft); font-size: 15px; }
-.chair { font-size: 12px; font-weight: 700; color: var(--accent-deep); background: var(--accent-wash); padding: 2px 8px; border-radius: 4px; align-self: center; }
+.why p { margin: 0; max-width: 40em; }
+.why p + p { margin-top: 6px; }
+
+.talks { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.talks li { display: grid; grid-template-columns: 96px 1fr; gap: 6px 16px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.talks .no { font-family: var(--font-display); font-weight: 600; color: var(--gold); border-left: 2px solid var(--gold); padding-left: 12px; align-self: start; line-height: 1.5; }
+.talks h3 { font-family: var(--font-display); font-weight: 600; font-size: clamp(22px, 5.2vw, 28px); line-height: 1.35; }
+.talks .sub { margin: 6px 0 0; font-weight: 700; font-size: 18px; line-height: 1.5; }
+.talks .who { margin: 8px 0 0; color: var(--ink-soft); font-size: 15px; }
+
+section.panel { background: #16382f; color: var(--cream); border-top: 0; }
+.panel .sec-title { color: var(--cream); margin-bottom: 18px; }
+.chairman { padding-bottom: 18px; border-bottom: 1px solid rgba(247,239,220,.3); }
+.chairman .tag { font-size: 13px; font-weight: 700; color: var(--gold-light); margin-right: 12px; }
+.chairman b { font-size: 20px; }
+.chairman span { display: block; margin-top: 2px; font-size: 15px; opacity: .88; }
+.panelists { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px 32px; padding-top: 18px; }
+.panelists b { display: block; font-size: 19px; }
+.panelists span { font-size: 15px; opacity: .88; }
+.panel + section { border-top: 0; }
 
 .frame { display: grid; grid-template-columns: 88px 1fr; gap: 6px 12px; margin: 0 0 22px; font-size: 15px; }
 .frame dt { font-weight: 700; }
@@ -115,11 +137,10 @@ section { padding: 40px 0; border-top: 1px solid var(--line); }
   padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline;
 }
 .principles li::before {
-  content: counter(p); font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--accent);
+  content: counter(p); font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--gold);
 }
 .principles b { font-weight: 700; }
 .principles span { color: var(--ink-soft); font-size: 15px; }
-.draft { margin: 14px 0 0; font-size: 13px; color: var(--ink-soft); }
 
 /* 신청서 */
 .apply { padding-bottom: 56px; }
@@ -134,11 +155,11 @@ label, legend { font-weight: 700; font-size: 15px; padding: 0; }
 .req { color: var(--warn); margin-left: 2px; }
 input[type="text"], input[type="tel"], input[type="email"], textarea {
   width: 100%; min-height: 50px; padding: 12px 14px;
-  border: 1px solid #b9c5c2; border-radius: 6px; background: #fff; color: var(--ink);
+  border: 1px solid #bfb596; border-radius: 6px; background: #fff; color: var(--ink);
   font: 400 16px/1.5 var(--font-body);
 }
 textarea { min-height: 104px; resize: vertical; }
-input:focus, textarea:focus { outline: 3px solid var(--accent-wash); border-color: var(--accent); }
+input:focus, textarea:focus { outline: 3px solid #d9cba6; border-color: var(--accent); }
 .field.bad input, .field.bad textarea, .field.bad .choice, .field.bad .consent { border-color: var(--warn); }
 .err { font-size: 14px; color: var(--warn); min-height: 0; }
 .err:empty { display: none; }
@@ -146,7 +167,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 7px; }
 .choice {
   position: relative; display: grid; gap: 2px;
-  padding: 14px 16px 14px 46px; border: 1px solid #b9c5c2; border-radius: 8px; cursor: pointer; background: #fff;
+  padding: 14px 16px 14px 46px; border: 1px solid #bfb596; border-radius: 8px; cursor: pointer; background: #fff;
 }
 .choice input { position: absolute; left: 16px; top: 18px; width: 18px; height: 18px; accent-color: var(--accent); margin: 0; }
 .choice b { font-size: 16px; }
@@ -179,7 +200,9 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 44px; color: var(--i
 footer b { color: var(--ink); }
 
 @media (max-width: 520px) {
-  .head { padding-top: 36px; }
+  .head { padding: 40px 0 36px; }
+  .talks li { grid-template-columns: 1fr; }
+  .talks .no { justify-self: start; }
   .principles li { grid-template-columns: 28px 1fr; }
   .principles span { grid-column: 2; }
   .card { padding: 22px 16px; }
@@ -187,16 +210,6 @@ footer b { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn { transition: none; }
-}
-
-/* 7대 실천 원칙: 숫자 카드 격자 */
-.pcards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-.pcards li { display: flex; flex-direction: column; gap: 14px; min-height: 118px; padding: 16px 16px 18px; background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; }
-.pcards .n { font-family: var(--font-display); font-size: 24px; font-weight: 700; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
-.pcards b { margin-top: auto; font-size: 17px; font-weight: 700; line-height: 1.35; }
-@media (max-width: 600px) {
-  .pcards { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .pcards li { min-height: 104px; padding: 14px 14px 16px; }
 }
 </style>
 </head>
@@ -206,18 +219,9 @@ footer b { color: var(--ink); }
 
 <header class="head">
   <div class="wrap">
-    <p class="host">서울특별시사회복지사협회 정책위원회 · 발제 및 토론</p>
-    <h1><span>사회복지사 인공지능(AI)</span><span>실천윤리 가이드라인</span></h1>
-    <p class="lede">사회복지실천 현장에서 AI를 어떻게 쓰고, 무엇을 지켜야 하는지 가이드라인을 발표하고 현장과 함께 토론합니다. 협회 교육장에 직접 오시거나 유튜브로 실시간 시청하실 수 있습니다.</p>
-
-    <dl class="facts">
-      <div><dt>일시</dt><dd>2026. 12. 16.(수) 15:00~17:00</dd></div>
-      <div><dt>장소</dt><dd>서울특별시사회복지사협회 교육장<small>온라인: 서울사회복지사 유튜브 실시간 중계</small></dd></div>
-      <div><dt>대상</dt><dd>서울시 내 사회복지사</dd></div>
-      <div><dt>주관</dt><dd>서울특별시사회복지사협회 정책위원회</dd></div>
-      <div><dt>신청 기간</dt><dd>2026. 11. 30.(월)~12. 14.(월)</dd></div>
-    </dl>
-
+    <p class="host">서울특별시사회복지사협회 정책위원회</p>
+    <h1><span class="h-sm">사회복지사 인공지능</span><span class="h-lg">실천윤리</span><span class="h-gold">가이드라인(안)</span></h1>
+    <p class="kind">토론회</p>
     <div class="actions">
       <a class="btn" href="#apply">참가 신청하기</a>
       <span class="pill" id="pill">신청 접수 중</span>
@@ -225,31 +229,64 @@ footer b { color: var(--ink); }
   </div>
 </header>
 
+<div class="band">
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>일시</dt><dd class="when">2026. 12. 16. (수)<small>오후 3시~5시</small></dd></div>
+      <div><dt>현장</dt><dd>서울시사회복지사협회 교육장</dd></div>
+      <div><dt>온라인</dt><dd>서울사회복지사 유튜브</dd></div>
+      <div><dt>대상</dt><dd>서울시 내 사회복지사</dd></div>
+      <div><dt>참가 신청</dt><dd>11. 30. (월) ~ 12. 14. (월)</dd></div>
+    </dl>
+  </div>
+</div>
+
 <main>
-  <section aria-labelledby="t-program">
+  <section class="why" aria-labelledby="t-why" style="border-top:0">
     <div class="wrap">
-      <h2 class="sec-title" id="t-program">발제와 토론</h2>
-      <p class="sec-note">발제 3인, 좌장을 포함한 토론 5인이 함께합니다.</p>
-      <div class="program">
-        <div>
-          <h3>발제</h3>
-          <ul class="people">
-            <li><b>김아래미 교수</b><span>서울여자대학교 사회복지학과</span></li>
-            <li><b>황흥기 대표</b><span>넥스트임팩트</span></li>
-            <li><b>김민재 차장</b><span>파라다이스복지재단</span></li>
-          </ul>
-        </div>
-        <div>
-          <h3>토론</h3>
-          <ul class="people">
-            <li><b>조소연 교수</b><em class="chair" style="font-style:normal">좌장</em><span>숭실대학교 사회복지학과</span></li>
-            <li><b>김윤영 교수</b><span>전북대학교 사회복지학과</span></li>
-            <li><b>이재흥 상임이사</b><span>시민기술네트워크</span></li>
-            <li><b>서미연 부장</b><span>동대문종합사회복지관</span></li>
-            <li><b>조상우 사무국장</b><span>태화해뜨는샘</span></li>
-          </ul>
-        </div>
+      <h2 class="sec-title" id="t-why">가이드라인이 필요한 이유</h2>
+      <p>AI의 오류나 편향은 이용자가 받을 지원에 영향을 줄 수 있습니다.</p>
+      <p>사회복지사가 AI의 제안을 검토하고 개인정보를 보호하려면 현장에서 함께 쓸 기준이 필요합니다.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-talks">
+    <div class="wrap">
+      <h2 class="sec-title" id="t-talks" style="margin-bottom:18px">발제</h2>
+      <ol class="talks">
+        <li>
+          <div class="no">발제 1</div>
+          <div>
+            <h3>왜, 어떻게 만들었는가</h3>
+            <p class="sub">사회복지사 AI 실천윤리 가이드라인 개발 과정과 주요 쟁점</p>
+            <p class="who">김아래미 교수 (서울여자대학교 사회복지학과) · 김민재 차장 (파라다이스복지재단)</p>
+          </div>
+        </li>
+        <li>
+          <div class="no">발제 2</div>
+          <div>
+            <h3>무엇을 지킬 것인가</h3>
+            <p class="sub">사회복지사 인공지능(AI) 실천윤리 가이드라인(안)의 주요 내용과 현장 적용 과제</p>
+            <p class="who">황흥기 대표 (넥스트임팩트, 한양여자대학교 사회복지학과 겸임교수)</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-panel">
+    <div class="wrap">
+      <h2 class="sec-title" id="t-panel">토론</h2>
+      <div class="chairman">
+        <span class="tag" style="display:inline">좌장</span><b>조소연 대표</b>
+        <span>사회복지연구소 마실, 숭실대학교 사회복지대학원 겸임교수</span>
       </div>
+      <ul class="panelists">
+        <li><b>김윤영 교수</b><span>전북대학교 사회복지학과</span></li>
+        <li><b>박성목 팀장</b><span>성동구립 송정동노인복지관</span></li>
+        <li><b>서미연 부장</b><span>동대문종합사회복지관</span></li>
+        <li><b>이재흥 상임이사</b><span>시민기술네트워크</span></li>
+      </ul>
     </div>
   </section>
 
@@ -261,14 +298,14 @@ footer b { color: var(--ink); }
         <dt>목표</dt><dd>AI를 통한 사회복지실천 혁신 및 이용자 삶의 질 향상</dd>
         <dt>가치</dt><dd>인간 존엄성, 사회정의</dd>
       </dl>
-      <ol class="pcards" aria-label="7대 실천 원칙">
-        <li><span class="n">01</span><b>인간중심성</b></li>
-        <li><span class="n">02</span><b>공공성</b></li>
-        <li><span class="n">03</span><b>형평성</b></li>
-        <li><span class="n">04</span><b>투명성</b></li>
-        <li><span class="n">05</span><b>책임성</b></li>
-        <li><span class="n">06</span><b>안전성</b></li>
-        <li><span class="n">07</span><b>프라이버시 보호</b></li>
+      <ol class="principles">
+        <li><b>인간중심성</b><span>AI는 사람의 판단을 돕는 도구로 쓰고, 사람이 개입할 수 있게 하며, 지나치게 의존하지 않는다.</span></li>
+        <li><b>공공성</b><span>인간 존엄성, 사회정의, 이용자 삶의 질을 높이고 이용자와의 신뢰를 쌓는 데 AI를 활용한다.</span></li>
+        <li><b>형평성</b><span>편향과 차별을 막고, 사회적 약자를 포함한 모든 사람이 AI 혜택과 논의 참여 기회를 공평하게 누리도록 한다.</span></li>
+        <li><b>투명성</b><span>AI를 썼다는 사실, 활용 수준, 한계, 판단 기준, 위험을 이해관계자가 알기 쉽게 공유한다.</span></li>
+        <li><b>책임성</b><span>각자의 역할과 책임을 다하고, 문제가 생기면 책임 소재를 밝혀 피해를 실질적으로 구제한다.</span></li>
+        <li><b>안전성</b><span>생명·신체·정신건강·재산에 피해가 없도록 위험 수준에 맞는 안전조치를 마련한다.</span></li>
+        <li><b>프라이버시 보호</b><span>부당한 감시를 막고, 개인정보는 정해진 목적의 필요한 범위에서만 처리한다.</span></li>
       </ol>
     </div>
   </section>
@@ -320,12 +357,12 @@ footer b { color: var(--ink); }
                 <label class="choice" for="f-offline">
                   <input type="radio" id="f-offline" name="attend" value="offline">
                   <b>현장 참석</b>
-                  <span id="offline-note">서울특별시사회복지사협회 교육장</span>
+                  <span id="offline-note">서울시사회복지사협회 교육장</span>
                 </label>
                 <label class="choice" for="f-online">
                   <input type="radio" id="f-online" name="attend" value="online">
                   <b>온라인 시청</b>
-                  <span>서울사회복지사 유튜브 실시간 중계</span>
+                  <span>서울사회복지사 유튜브</span>
                 </label>
               </div>
             </fieldset>
@@ -371,7 +408,7 @@ footer b { color: var(--ink); }
             <div><dt>접수번호</dt><dd id="r-id"></dd></div>
             <div><dt>성함</dt><dd id="r-name"></dd></div>
             <div><dt>참석 방법</dt><dd id="r-attend"></dd></div>
-            <div><dt>일시</dt><dd>2026. 12. 16.(수) 15:00~17:00</dd></div>
+            <div><dt>일시</dt><dd>2026. 12. 16. (수) 오후 3시~5시</dd></div>
             <div><dt>장소</dt><dd id="r-place"></dd></div>
           </dl>
         </div>
@@ -382,7 +419,7 @@ footer b { color: var(--ink); }
 
 <footer>
   <div class="wrap">
-    <b>서울특별시사회복지사협회</b><br>
+    주관 <b>서울특별시사회복지사협회 정책위원회</b><br>
     문의: 회원조직팀 02-786-2962
   </div>
 </footer>
@@ -395,7 +432,7 @@ var GAS_URL = 'https://script.google.com/macros/s/AKfycbzhbRq6UsAL6jbK4VdtVh7rSf
 
 var OPEN  = new Date('2026-11-30T00:00:00+09:00');
 var CLOSE = new Date('2026-12-14T23:59:59+09:00');
-var PLACE = { offline: '서울특별시사회복지사협회 교육장', online: '서울사회복지사 유튜브 실시간 중계' };
+var PLACE = { offline: '서울시사회복지사협회 교육장', online: '서울사회복지사 유튜브' };
 var LABEL = { offline: '현장 참석', online: '온라인 시청' };
 
 var $ = function (id) { return document.getElementById(id); };
