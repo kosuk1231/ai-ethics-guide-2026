@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자료집 · 사회복지사 인공지능 실천윤리 가이드라인 마련을 위한 정책토론회</title>
+<meta name="description" content="2026. 12. 16.(수) 사회복지사 인공지능 실천윤리 가이드라인 마련을 위한 정책토론회 자료집(PDF) 보기·내려받기">
+<meta property="og:title" content="정책토론회 자료집 · 사회복지사 인공지능 실천윤리 가이드라인">
+<meta property="og:description" content="발제 1·2와 가이드라인 전문이 담긴 자료집(PDF, 80쪽)을 휴대폰에서 바로 보거나 내려받을 수 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f4eee0; --sheet: #fffdf8; --band: #e9dfc6; --ink: #16332b; --ink-soft: #5d6a61;
+  --line: #d8ccb1; --accent: #1a4a3d; --accent-deep: #123229; --gold: #8f6b2c; --gold-light: #e6cb8d; --cream: #f7efdc;
+  --font-display: "Noto Serif KR", "Nanum Myeongjo", "Batang", serif;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent-deep); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.head { padding: 44px 0 36px; color: var(--cream);
+  background: radial-gradient(circle at 88% 18%, rgba(230,203,141,.20), transparent 46%), radial-gradient(circle at 12% 110%, rgba(230,203,141,.10), transparent 50%), #12362d; }
+.host { font-size: 14px; font-weight: 700; color: var(--gold-light); letter-spacing: .02em; margin: 0 0 14px; }
+.tag { display: inline-block; font: 700 14px/1 var(--font-body); color: #12362d; background: var(--gold-light); padding: 7px 12px; border-radius: 6px; margin-bottom: 16px; letter-spacing: .08em; }
+h1 { margin: 0; font-weight: 700; line-height: 1.22; letter-spacing: -.01em; }
+h1 span { display: block; }
+.h-sm { font-family: var(--font-body); font-size: clamp(20px, 5.4vw, 28px); }
+.h-lg { font-family: var(--font-display); font-size: clamp(44px, 13vw, 72px); line-height: 1.15; }
+.h-gold { font-family: var(--font-display); font-size: clamp(30px, 9vw, 48px); color: var(--gold-light); }
+.kind { display: flex; align-items: center; gap: 14px; margin: 12px 0 0; font-family: var(--font-display); font-size: clamp(18px, 4.6vw, 22px); font-weight: 600; }
+.kind::after { content: ""; flex: 0 1 160px; height: 1px; background: var(--gold-light); opacity: .7; }
+.when { margin: 18px 0 0; font-size: 15px; color: rgba(247,239,220,.85); }
+
+.get { margin-top: -18px; }
+.card { background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 22px 20px; box-shadow: 0 6px 24px rgba(18,54,45,.10); }
+.file { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; }
+.ficon { flex: none; width: 46px; height: 56px; border-radius: 6px; background: #12362d; color: var(--gold-light); display: grid; place-items: center; font: 700 13px var(--font-body); position: relative; }
+.ficon::before { content: ""; position: absolute; right: 0; top: 0; border-style: solid; border-width: 0 12px 12px 0; border-color: transparent var(--paper) #2c5446 transparent; }
+.fname { font-weight: 700; line-height: 1.4; }
+.fmeta { font-size: 14px; color: var(--ink-soft); }
+.btns { display: grid; gap: 10px; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; border-radius: 10px; text-decoration: none; font: 700 18px/1 var(--font-body); }
+.btn.primary { background: var(--accent); color: var(--cream); }
+.btn.primary:hover { background: var(--accent-deep); }
+.btn.ghost { background: transparent; color: var(--accent-deep); border: 2px solid var(--accent); }
+.btn svg { width: 20px; height: 20px; }
+.hint { margin: 12px 0 0; font-size: 13px; color: var(--ink-soft); }
+
+.sec { margin: 30px 0 0; }
+.sec h2 { font-family: var(--font-display); font-size: 22px; margin: 0 0 10px; }
+.toc { list-style: none; margin: 0; padding: 0; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; }
+.toc li + li { border-top: 1px solid var(--line); }
+.toc a { display: grid; grid-template-columns: 74px 1fr auto; gap: 10px; align-items: baseline; padding: 14px 16px; text-decoration: none; color: var(--ink); }
+.toc b { font-size: 13px; color: var(--gold); }
+.toc span { font-weight: 500; line-height: 1.45; }
+.toc small { display: block; font-size: 13px; color: var(--ink-soft); font-weight: 400; }
+.toc em { font-style: normal; font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+.facts { margin: 0; padding: 4px 16px; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; }
+.facts div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; padding: 10px 0; }
+.facts div + div { border-top: 1px solid var(--line); }
+.facts dt { font-weight: 700; font-size: 14px; color: var(--gold); }
+.facts dd { margin: 0; font-weight: 500; }
+
+.foot { margin: 34px 0 0; padding: 22px 0 40px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-soft); }
+.foot a { font-weight: 700; }
+</style>
+</head>
+<body>
+<header class="head">
+  <div class="wrap">
+    <p class="host">서울특별시사회복지사협회 정책위원회</p>
+    <div class="tag">자료집</div>
+    <h1>
+      <span class="h-sm">사회복지사 인공지능</span>
+      <span class="h-lg">실천윤리</span>
+      <span class="h-gold">가이드라인</span>
+    </h1>
+    <p class="kind">마련을 위한 정책토론회</p>
+    <p class="when">2026. 12. 16.(수) 15:00~17:00 · 서울시사회복지사협회 교육장</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="get">
+    <div class="card">
+      <div class="file">
+        <div class="ficon" aria-hidden="true">PDF</div>
+        <div>
+          <div class="fname">정책토론회 자료집</div>
+          <div class="fmeta">PDF · 80쪽 · 3.8MB</div>
+        </div>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="2026-ai-ethics-forum.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          바로 보기
+        </a>
+        <a class="btn ghost" href="2026-ai-ethics-forum.pdf" download="2026_사회복지사_AI_실천윤리_정책토론회_자료집.pdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          내려받기
+        </a>
+      </div>
+      <p class="hint">휴대폰에서는 '바로 보기'로 연 뒤 공유 버튼에서 '파일에 저장'을 고르면 보관할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="toc-h">
+    <h2 id="toc-h">목차</h2>
+    <ul class="toc">
+      <li><a href="2026-ai-ethics-forum.pdf#page=2" target="_blank" rel="noopener"><b>행사 안내</b><span>토론회를 열며 · 진행 순서</span><em>2쪽</em></a></li>
+      <li><a href="2026-ai-ethics-forum.pdf#page=4" target="_blank" rel="noopener"><b>발제 1</b><span>왜, 어떻게 만들었는가<small>김아래미 교수 · 김민재 위원</small></span><em>4쪽</em></a></li>
+      <li><a href="2026-ai-ethics-forum.pdf#page=23" target="_blank" rel="noopener"><b>발제 2</b><span>무엇을 지킬 것인가<small>황흥기 대표</small></span><em>23쪽</em></a></li>
+      <li><a href="2026-ai-ethics-forum.pdf#page=46" target="_blank" rel="noopener"><b>가이드라인</b><span>사회복지사 인공지능(AI) 실천윤리 가이드<small>7대 윤리 기준별 실천 기준</small></span><em>46쪽</em></a></li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="info-h">
+    <h2 id="info-h">행사 정보</h2>
+    <dl class="facts">
+      <div><dt>일시</dt><dd>2026. 12. 16.(수) 15:00~17:00</dd></div>
+      <div><dt>장소</dt><dd>서울시사회복지사협회 교육장</dd></div>
+      <div><dt>온라인</dt><dd>서울사회복지사 유튜브 생중계</dd></div>
+      <div><dt>주관</dt><dd>서울특별시사회복지사협회 정책위원회</dd></div>
+    </dl>
+  </section>
+
+  <footer class="foot">
+    <a href="/">정책토론회 안내 페이지로</a>
+  </footer>
+</main>
+</body>
+</html>
